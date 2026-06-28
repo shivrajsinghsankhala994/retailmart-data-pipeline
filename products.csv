@@ -1,0 +1,5 @@
+product_id,product_name,category,price
+201,Laptop,Electronics,45000.0
+202,Mouse,Accessories,800.0
+203,Keyboard,Accessories,1500.0
+204,Monitor,Electronics,12000.0

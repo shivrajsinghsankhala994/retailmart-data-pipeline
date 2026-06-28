@@ -1,0 +1,7 @@
+print("\nSummary Report")
+    # print("-" * 35)
+    # print(f"Total Transactions : {total_transactions}")
+    # print(f"Total Revenue      : Rs. {total_revenue:,.2f}")
+    # print(f"Top Selling City   : {top_city}")
+    # print(f"Top Selling Product: {top_product}")
+    # print("-" * 35)
